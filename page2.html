@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>تولدت مبارک 💚</title>
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    min-height: 100vh;
+
+    background: radial-gradient(circle, #18543b, #061b12);
+
+    font-family: Tahoma, sans-serif;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow-x: hidden;
+
+    padding: 25px 15px;
+
+}
+
+.container {
+
+    width: 100%;
+
+    max-width: 430px;
+
+    text-align: center;
+
+    animation: show 2s ease;
+
+}
+
+h1 {
+
+    color: #b6ffd2;
+
+    font-size: 30px;
+
+    margin-bottom: 25px;
+
+    text-shadow: 0 0 20px #38ff91;
+
+}
+
+.photo {
+
+    width: 250px;
+
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    border: 3px solid #8affb5;
+
+    box-shadow: 0 0 35px #35e88c80;
+
+    margin-bottom: 25px;
+
+    animation: glow 3s infinite alternate;
+
+}
+
+.message {
+
+    font-size: 16px;
+
+    line-height: 2.5;
+
+    color: #e2ffed;
+
+    margin: 15px 0;
+
+}
+
+.line {
+
+    width: 70%;
+
+    height: 1px;
+
+    background: #75e9a5;
+
+    margin: 20px auto;
+
+}
+
+.music {
+
+    background: #14633f;
+
+    border: 1px solid #8affb5;
+
+    color: white;
+
+    border-radius: 30px;
+
+    padding: 12px 25px;
+
+    margin-top: 15px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+
+.heart {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    animation: float 7s linear infinite;
+
+    opacity: 0.7;
+
+    pointer-events: none;
+
+}
+
+@keyframes show {
+
+    from {opacity: 0; transform: translateY(40px);}
+
+    to {opacity: 1; transform: translateY(0);}
+
+}
+
+@keyframes glow {
+
+    from {box-shadow: 0 0 15px #35e88c;}
+
+    to {box-shadow: 0 0 40px #35e88c;}
+
+}
+
+@keyframes float {
+
+    to {
+
+        transform: translateY(-110vh) rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>تولدت مبارک! 💚</h1>
+
+    <!-- عکس خودت را جایگزین کن -->
+
+    <img src="her-photo.jpg.jpg" class="photo" alt="عکس تولد">
+
+    <div class="line"></div>
+
+ <div class="message">
+
+  بعضی زیبایی‌ها رو نمی‌شه فقط با چند تا کلمه توصیف کرد؛ باید دیدشون تا فهمید چقدر خاص و تماشایی‌ان... تو از همون آدمایی که زیبایی چهره، لبخند دلنشین و جذابیت خاصشون ناخودآگاه توجه آدم رو به خودش جلب می‌کنه. ✨
+
+<br><br>
+
+تولدت مبارک دختر زیبا! 💚🎂
+
+<br><br>
+
+فکر کنم تقویم هم با ثبت روز تولدت، یکی از قشنگ‌ترین روزهاش رو به خودش اضافه کرده؛ چون دنیا توی این روز یه دلیل دیگه برای قشنگ‌تر بودن پیدا کرده.
+
+<br><br>
+
+امیدوارم سال جدید زندگیت پر از لبخندهای واقعی، اتفاقای شیرین، آرزوهای برآورده‌شده و لحظه‌هایی باشه که هیچ‌وقت از خاطرت نرن.
+
+<br><br>
+
+راستش بعضی آدما بدون اینکه حتی متوجه باشن، می‌تونن حال آدم رو خوب کنن؛ تو هم از همون آدمایی. نمی‌دونم چطور، ولی حضورت یه جذابیت و حس خوب خاصی داره که دوست‌داشتنیه.
+
+<br><br>
+
+امیدوارم همیشه همین‌قدر زیبا، درخشان و دوست‌داشتنی بمونی و زندگی همیشه به قشنگی لبخندت باهات رفتار کنه.
+
+<br><br>
+
+شاید این روز، شروع یه سال فوق‌العاده برای تو باشه و شاید هم شروع اتفاقای قشنگ‌تری...
+
+<br><br>
+
+تولدت مبارک، دختر دوست‌داشتنی! 💚🎂
+
+</div>
+
+    <div class="line"></div>
+
+    <p style="color:#aaffca">
+
+        امیدوارم به تمام آرزوهای قشنگت برسی 🌱
+
+    </p>
+
+    <!-- فایل آهنگ -->
+
+   <audio id="song" src="music2.mp3" autoplay loop></audio>
+
+    
+</div>
+
+<script>
+
+const song = document.getElementById("song");
+
+window.addEventListener("load", function() {
+    song.volume = 0.7;
+
+    song.play().catch(error => {
+        console.log("مرورگر اجازه پخش خودکار نداد");
+    });
+});
+
+// قلب های متحرک
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = "💚";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+
+}
+
+setInterval(createHeart, 600);
+</script>
+
+</body>
+
+</html>
